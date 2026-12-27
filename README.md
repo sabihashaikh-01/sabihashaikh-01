@@ -14,7 +14,7 @@
 
 ## 👩‍💻 Who I am
 
-I'm **Sabiha**, an **Analyst** with an **MBA in Business Analytics and HR**.
+I'm **Sabiha**, a **Future Analyst** with an **MBA in Business Analytics and HR**.
 
 I connect **business, people and data**. I build AI and data apps in Python that turn messy information into clear answers for better decisions.
 
