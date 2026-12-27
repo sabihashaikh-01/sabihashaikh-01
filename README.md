@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=180&section=header&text=Hi,%20I'm%20Sabiha&fontColor=ffffff&fontSize=46" width="100%" alt="Hi, I'm Sabiha"/>
+<img src="./banner.svg" width="100%" alt="Sabiha, Analyst with an MBA in Business Analytics and HR. Builds AI and data apps in Python."/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=4F46E5&center=true&vCenter=true&width=600&lines=Analyst;MBA+%7C+Business+Analytics+%26+HR;I+build+AI+apps+with+Python;Data+%E2%86%92+insights+%E2%86%92+decisions;AI+suggests%2C+humans+decide" alt="Analyst. MBA, Business Analytics and HR. I build AI apps with Python. Data to insights to decisions. AI suggests, humans decide."/>
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
 
 </div>
+
+**[📊 Projects](#-try-my-work-click-to-open) &nbsp;|&nbsp; [💼 What I do](#-what-i-do)**
 
 ## 👩‍💻 Who I am
 
